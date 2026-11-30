@@ -1,0 +1,10 @@
+{
+  "message": "",
+  "offres": {
+    "pro1": "Pro — 1 agent : 25 000 FCFA / an",
+    "proEquipe": "Pro — équipe : 24 000 FCFA / agent / an (2 à 5 agents), 20 000 FCFA / agent / an (6 à 15 agents)",
+    "proProjet": "Pro — projet entier (16 agents et +) : forfait 300 000 FCFA / an",
+    "testeur": "Testeur 1 mois : offert pour les organisations partenaires (quotas inclus dans la clé)"
+  },
+  "revoked": []
+}
